@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T08:52:47+09:00",
- "generated_at_display": "2026-12-12 08:52 KST",
+ "generated_at": "2026-12-12T21:18:04+09:00",
+ "generated_at_display": "2026-12-12 21:18 KST",
  "total": 10,
  "ok": 10,
  "failed": 0,
@@ -399,38 +399,7 @@
    "atr14": 7.35,
    "stale": false,
    "error": null,
-   "news": [
-    {
-     "t": "\"전례 없는 일\"…2.6조원 과징금 철퇴에 애플 반발 - 한국경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wemxMR3h4emlSS2V4Y0RCWi0tc1VaTHVSdEg3WVpZajdERWZ2MVRXYTNNdTBhOFZUVUtqalBCRjJfZG9hOXhMR3I3WDFkcTZXc2JFMS1iQ3BuZw?oc=5",
-     "s": "한국경제",
-     "d": "12-11"
-    },
-    {
-     "t": "현관 보안부터 냉난방까지…애플이 집 안에 눈 돌리는 이유 - 디지털데일리",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01ell4SUdlWGtmUDcyaWxXYi1NSGE2MF9raHRwMGJmQl9nYlZERE9RMTlMbFFhalA4QnJUeUNOT0NDR3lLS19uR0FORExOM1J4enVMY3I5ZEF6XzNyb2JqM3QwY24?oc=5",
-     "s": "디지털데일리",
-     "d": "12-11"
-    },
-    {
-     "t": "애플 AI 시리, 아시아에서 유일하게 조선일보와 제휴… 왜? - 미디어오늘",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45aDM2LXZESGItRURCZVEzOGlDTl9rX2x6U0o4dFJBejRCU1NwdWdJc0pTYTE3MDg2UVc2d2VibGEtd2ltRU9SbGwxcXJaWlZmbHBpSDFoRXpJUXVxWjFiR3prR211Y3FOTVBXT3hiVFI?oc=5",
-     "s": "미디어오늘",
-     "d": "12-10"
-    },
-    {
-     "t": "애플 TV '더 원티드 맨' 공식 트레일러 공개… 휴 로리, 탈옥을 모의하다 - Hypebeast.KR",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1BCb0JORkNYUjZhSEVYaVNEU1FxZHpuZlFCZV96YzRscUYwak0xM3l1SVdxazZFdnR6ZHFkZUhhTkdfSEVSNkpnVHRFb2VJU2dWZTBsYWFPRWpkSU16ZU1ET3paRnV1VjVNOWJydlpzYXVLeVV2c2JzRFRtd3lNYkotNGltWEp3VkpyXzJqaTctS1JXemxUajZmUXBSVWU5MVRF?oc=5",
-     "s": "Hypebeast.KR",
-     "d": "12-11"
-    },
-    {
-     "t": "애플 아이폰 합의금 최대 95달러, 21일 마감…청구자 많으면 25달러 밑으로 떨어진다 - 위키트리",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pM2FZX05aS0RROTc3NjRQeUdseHFrTGFWQVFFM2YwUTNfLWd4Q0p2SWlzVXg4V0lLYUR0N2xOYmxZdHNVMGhieWtEVG95Yy1Tc0dJSkJR?oc=5",
-     "s": "위키트리",
-     "d": "12-12"
-    }
-   ]
+   "news": []
   },
   {
    "hist": [
@@ -828,22 +797,16 @@
    "error": null,
    "news": [
     {
-     "t": "팔란티어 테크, AIPCon 12서 기업 AI 주도권 확보 강조 - Investing.com 한국어",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LcXJMV1RuekpXTW5HSFg2OVVoZ2pWNXhqYkFRQkhOb0w3bV9rRE5hZGFndTFER1U5dDZtcmhhbU1taW9ERVVLRTNBd21qdFBfVkFwUjczeWVjUlZfc3dTaEg0TGhHRmh5ZllDdWg2Yw?oc=5",
-     "s": "Investing.com 한국어",
-     "d": "12-11"
-    },
-    {
      "t": "팔란티어, 미라 무라티의 싱킹머신스랩과 AI 동맹…기업용 인공지능 시장 공략 - 제민일보",
      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XbTczNkNQbmdoTG1wYW9BbEppeGJFV3JnQ2s1UFlqdTBudFpEZFhvMWIxa1BUNDBEc0VDWFA5N0lTVHV4dlZMVVRCZTlWWmw0VkVnQ002Z21zN3A3bHk1MEg0c0ZIN1E?oc=5",
      "s": "제민일보",
      "d": "12-12"
     },
     {
-     "t": "팔란티어 CEO, 특정 AI 기업 독점 美 전략 위험 경고 - 파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEZDlfQl9xZzJvWUR4UG9PU19ramlWX3U5eVZMM2xRTzdCUEN4RVpQSHV4bXBYZXpPMjBWUU83bjhNQjVGWlZQZDB2OWdjQ3kxUlpjWGJfRlVoZw?oc=5",
-     "s": "파이낸셜뉴스",
-     "d": "12-11"
+     "t": "새로운 AI 파트너십이 팔란티어 주식의 투자 스토리를 바꾼 것일까? - Simply Wall St",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMEp2cDF6a2V2MVNaU3ZrREk4Q0d1WEd5eG9IRDF4MFhTNnBqb2ZYbnJ3czZkdmhxbmhUR3hYTVZ6eVJSSmpPMEVQSDhsZnB3RGZnSTJkMmpZSUYzeEc2TEtKSGJSbjBNZi12TDhKbU5Zc2hyN293VG1tZHVGNGdyd0FBbDBRLV9USlpfcWRoVHA3cnE1NmMwZmVvdE5SYzgw0gGmAUFVX3lxTE9ndmw3UnFHTkQ2Tzd2Nm9fMTF4LTZKMHZMekpGSkFfRVI0WGhGNElmY3pELWhheTBwTDVVcEJDX0ZWc29HaHAwSk1HVzFLMlFNNGh1cTA3QVNWZDRLZ2RkMHdsREllVUNQS2pBSVRSNWtLRnpqb1dqbXQ3dGliQlRfWTNSTFpFX1FpTTU4cXlJa0lwMWpDeWhFQjZGVEM0anVDSGlPblE?oc=5",
+     "s": "Simply Wall St",
+     "d": "12-12"
     },
     {
      "t": "팔란티어 테크 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
@@ -852,10 +815,16 @@
      "d": "12-11"
     },
     {
-     "t": "팔란티어 CEO “하나의 AI 모델이 시장 지배하면 미국에 재앙” - 블록미디어",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nVGVlMDVTUHl6XzNtNl81NC1XUE5GSHRjRjJ1Q1ZqQktZVG5LVG4yVUhyV3VrcWwzT1dfR1MxellWcEtrSHBTVVd1ZTJRSGVSbnVVd1Q5d2g?oc=5",
-     "s": "블록미디어",
-     "d": "12-11"
+     "t": "네이버클라우드, “팔란티어와 비슷한 국방AI 개발” - KBS 뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51aDk3NnhBYWhGMHBNYUV2WE1fWWYyem5yN3ozWlJSTHhiYlBETE9HN0RxRnp5N3RaemZaMUNmVUxWanhCLXVKRG1jWkZLTUJHek1RNWhDd3pZRW8?oc=5",
+     "s": "KBS 뉴스",
+     "d": "12-09"
+    },
+    {
+     "t": "[월가 톡톡] 팔란티어 송년회 연 美 예술센터, 사과에 행사 취소까지 - 연합인포맥스",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HM3J3NTE3LWNmbUtnYjRodzhZMXNFYm8xMXRsU3lmdVZXeVpycGdqeEFobUh6ZURzUmlJU0xpYXpsZlU1SEZIcVZiejE1cXYxOVBlZHctbGhySl9DQ3YydUxNOExhMmJRaDFxMzl5RXY?oc=5",
+     "s": "연합인포맥스",
+     "d": "12-08"
     }
    ]
   },
@@ -1244,45 +1213,45 @@
     "핵심 지표가 없어 판단을 보류합니다"
    ],
    "entry": 135.97,
-   "stop": 120.4,
+   "stop": 120.26,
    "resistance": 176.42,
-   "risk_pct": 11.4,
+   "risk_pct": 11.6,
    "ma20": 135.97,
    "ma200": null,
    "rsi14": 56.3,
-   "atr14": 7.78,
+   "atr14": 7.85,
    "stale": false,
    "error": null,
    "news": [
     {
-     "t": "스페이스X 주가 상승세 주목…스타십·스타링크 중심 독자 성장 전략 관심 - 제민일보",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QmJ3eVkxZGJtazg3TVd0a0diZUJEcVBocE9Ibl9YdHN5OGRHV05kV3hyM1NsejI0aVdST21XWElsM3l0SEFfRGc1bTVyMG82Q0FQV2haMDJNSFJMRkctZUc0ZUpDRXM?oc=5",
+     "t": "스페이스X, 66조원 AI 데이터센터 첫 승인…'콜로서스3' 시동 - 디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FeTZ0djROMU9CVlNkS2tmMzdvdnhpOG5JRGpOTTJudW41cDk5cmRKV1ZrZnFaVFZmZmhHUVBueEtDRVo5d2xDYjlFeURQcHJ4NV83aDV5RXdwRmx5VndFYkNIODN1ZDF1MFhjbDZJUS1sMkE?oc=5",
+     "s": "디지털투데이",
+     "d": "12-11"
+    },
+    {
+     "t": "만리장성보다 높다…19ｍ 거대 벽 세우는 스페이스X, 왜 - 중앙일보",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHbHM5enNDbEtjcHR5MWl2WTZKOG1FbXpLWEtENkNkMk5taFNGREVoV251c0FwcGZPc0dRN1JNT1VpdWRfcEx3ZHFOY0JfSXI1ZVU4TndB?oc=5",
+     "s": "중앙일보",
+     "d": "12-12"
+    },
+    {
+     "t": "스페이스X 스타링크 독주에 유럽 도전장…아이스아이·노키아 독자 위성망 구축 - 제민일보",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LMm9zVDlETDN0MlFfOFNZSVRUd0dLM0o2d3lScktmdmZNTi1wZ0Z4dUxocVRlRG11RDU1SEF4elFTbVJFaW0zVG9qcTR2Unc1WWlHQjBzNU5KcktwV1Qyak9TYzlXemM?oc=5",
      "s": "제민일보",
      "d": "12-12"
     },
     {
-     "t": "스페이스X 위성 100만 기 승인...우주 환경 재앙 우려 - YTN",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04dHpqWk1HZWpjU2tZaHdab1ZRUkhSRU4yS3pYMGVYSFZqNy1EV1J0RW5XQnNvZDRMR2dMNFcwazBKb0xFWjJ2eU9fcHhCWmRUYzFYQUtyRUk2dll5Y0E?oc=5",
+     "t": "우주로 향할 스페이스X 100만 기...인류 도약일까, 재앙일까 [자막뉴스] - YTN",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JQ0Y4T1RlZ0hSREl0Qk5vdVVyQjlFUFlEc1c1OUVZMnQtei1vcFRwSzZMT1ZwM1VIZC1RclN4bF9iVldNblE0bU1pRk1BbHFEQVBkVWVlbklPS3kzbWc?oc=5",
      "s": "YTN",
      "d": "12-12"
     },
     {
-     "t": "스페이스X ETF 광고했다가…한투운용 '120억 과징금' 위기 - 한국경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iLXlXVEU0NVNWbTRHOFN1OWxNM01lcGQ0WW8zTEl5VTY2NW9ZTFBwbHUxODBHWm9rbkdjNTNkNWl0Y1JNMXNhTWxIWHphdDRDVXk2d1hsTXRrdw?oc=5",
-     "s": "한국경제",
-     "d": "12-11"
-    },
-    {
-     "t": "제2우주센터, 고흥에 짓는다... 스페이스X처럼 로켓 회수 목표 - 조선일보",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWlteVMzMzB4NGV0YkNqX0FUa0pQY3pxYUpwUzFhRmdJZmVCa2pPaGJvNHd6eXI0dGtEUm9wSzk5ckUwQVVVdlY1aG04ZzRGVDBqWFItX1N1VzJuTzRhaXNQUnN4QXZ3M2FwSVB4V0NONVF1WTNDRDQxZlNWb2QxS3Bpcw?oc=5",
-     "s": "조선일보",
-     "d": "12-09"
-    },
-    {
-     "t": "머스크의 스페이스X 송년회에 휴머노이드 UFC…날아차기에 ‘털썩’ [현장영상] - KBS 뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6eEU3M0lUS094SmhZX0J0WXdDYUlueVg1T2J5c2liVUZFUC1lYXdiTUxPWXptSlYtdnNocEZiV1Blb0gtY1NCU3VtNjVEZl82U0FjYUF2ME9XUXM?oc=5",
-     "s": "KBS 뉴스",
-     "d": "12-09"
+     "t": "스페이스X, 데이터센터에 19ｍ 방음벽…만리장성보다 높아 - 연합뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvWWlKU254cFpkM1p3d1ZNdTdxOUJ0SmJkYWhuZDRQcUdJX3ZmQWVoMk5zYktERW9uSVlyQmpBY1phR3FqWXVEUldlQ0EzbkV0ZUFycnQwNTItdWvSAWBBVV95cUxNT0NhNDdDRE9CdVV5NTEwUG8yWUZOZUZZamRCRktadjVadjk4OFhKdWJYZEwwX1YxZjBHUm13S0hBOUhQWE5XSzJzWjZJR29SRldKaTRLamtQd3kwa29vbjM?oc=5",
+     "s": "연합뉴스",
+     "d": "12-12"
     }
    ]
   },
@@ -1682,34 +1651,34 @@
    "error": null,
    "news": [
     {
-     "t": "인텔, 마이크로소프트 반도체 패키징 고객 확보…14A 수율 개선에 파운드리 탄력 - 제민일보",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVS1aa1E0QVg0MXNzcUVhNTdTZWVvWVhZUmhIU2RSWUx6M0theUVPTDllckpxdktLb09YVWJyQnJLN2I5UTlzMWlVNmlaaEw4bTRLbGViX0NCdjMzakNQcGg3b0dpQTQ?oc=5",
-     "s": "제민일보",
+     "t": "젤리 히어로 - Descarga gratuita y reproducción en Windows - Microsoft",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3FvMk5xOFJCSFRpV053alF1ckFScWZvS1ZZaGc5Wko1MC1OalpvQXh3ZGRsV0NlemtkWVo4VnNXeWk4ODFQSldYVnZ0T25OanNZNmQtNmQzbGExSi1wcUNQenVDSUJtQ29OTjR5R0Z5dkhDNnBJcnBVUnlodm52ei1TZkdLVE9VOHlCZ2RtUU4wVHJsVF9PcA?oc=5",
+     "s": "Microsoft",
      "d": "12-12"
     },
     {
-     "t": "마이크로소프트 윈도 보안 정보 누락 논란…기업용 시스템 관리 체계 주목 - 제민일보",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNVmM5SGN3OUhwS1hucXBSbHpoYkk0eHNLOXJBX25rTF9xTm9xV1dXdzhZekdhSThaOWE2ZGU2OXdJN2hxVnB2aUxuZHozek1EUEJ4ZGwxWWRrQTVkcmIzVl9uOHl3VFE?oc=5",
-     "s": "제민일보",
-     "d": "12-12"
-    },
-    {
-     "t": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려 - 보안뉴스",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqWm9ld3NJdVlKVE5od0hUUGlhRWp5QUVzeHctSXNEeTgtejg0ZDFVSEV3ZHhpZVRSQTVjNk5wVUI1QWhxMFhULTMzaHZQNTU3ck9TWlAzVzNVcm9JUWt3a21wS1JxNFdhcXpV?oc=5",
-     "s": "보안뉴스",
-     "d": "12-11"
-    },
-    {
-     "t": "MS 보안 패치 공개 36시간 만에 서버 1579대 해킹 - 디일렉",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hWU8tWW5wV0ZTdG1yaFVzdDVDR0xDUEJvc0doSzlrWG9wd0FwNXNKTVJ0S3RsMWFlX19tNUktNWROelZGOG96bHJLcWFCaHB4MXJfUFUwenRFUV9Ud2JNREtHckxOdw?oc=5",
-     "s": "디일렉",
+     "t": "함께하면 더 강합니다: 전사적 혁신을 실현하는 IBM과 Microsoft - IBM",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWXlaNU1JMGlvQnF2bHZhT3M0REFVdkNjSnpqZHl0bDJJdVFiQTFJdU9kY0NNUXhqVjlOZ29IZHFtZWVIeDVkbnFhTkpWQnRHbUtLVzEycFFPSkRObU1oUGUtRVV6WkVXb1V5OTd3MUY4M2UwQ1ZtdkJvZVZoRGhQVWp2MFhGb2wtZkVEeHM0eVNlSjZnV0QwYTRMNU4tQ1JJTWE2SXkwVVM0bnNWZU9ZUUhDelBQeTdqbzNZRjE3WXU?oc=5",
+     "s": "IBM",
      "d": "12-10"
     },
     {
-     "t": "[긴급] MS·팔로알토·F5·지오서버 보안 취약점 발견…KISA, 보안 업데이트 권고 - 데일리시큐",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wTmNxd1pyX1VQckpxcXNmVFFRSTJoaU05S0MzX1huWXJLUFA2TE1yR2xEVWRaSFhnTE8ybkdhdU1pX0tfeHVkelNOMkZfbmk5amlJbGI0S0ROU09FejdhUjJid2JyNUVkWVlBQg?oc=5",
-     "s": "데일리시큐",
-     "d": "12-11"
+     "t": "이런, 우리 모두 Microsoft에 의존했다가 또 데였다 - GeekNews",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QOWJBQWROX09Hc04tSjROVGVhZFRNRUlQZDNLRGtaU1lWRE1xZTJHVUxuN3AyeWtoYkRSMGIyYlpjQXpxV1BIR3dORQ?oc=5",
+     "s": "GeekNews",
+     "d": "12-12"
+    },
+    {
+     "t": "“AI Capabilities Have Run Ahead of Safety”, per Microsoft’s Brad Smith. Microsoft Can Afford the Rules - TIKR.com",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjM0WTVnS3RQNzdYNzdhbkVPeTlpMjBaM0FHZzllbGNXZ1VfOVBiN0tkV1RMaDQyLWN0ZmtUcjROVVZGSzRUOU0xenNtRGxqcUJDRVJnSTNqZWJaSFNQNVl6YUItZmZEN011bmtBY0ZFTGpoUlZEc2stUnZiX1hSa1lFUGFrd3VpdXMxOA?oc=5",
+     "s": "TIKR.com",
+     "d": "12-12"
+    },
+    {
+     "t": "마이크로소프트, 인터넷 정보 서비스 결함 긴급 패치…3004대 서버 공격 포착 - 초이스스탁US",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RVDdsOWVnV0E0WVJPZGNTWGdnN005WVY4YV9hdjhVb0tvRktQLWNCTkcxQ1pITE1ibUplUEdzb1VLREdCTFdkeDk4YXBmc3FSRE5zSFlYVTB0ZW0xRTJTRmhnc0g4Zms?oc=5",
+     "s": "초이스스탁US",
+     "d": "12-12"
     }
    ]
   },
@@ -2121,22 +2090,22 @@
      "d": "12-10"
     },
     {
-     "t": "2027년 수익성 방어 사활…삼성전자, ’트라이폴드2’ 힘 빼고 실리 노선 By FinancialPost - Investing.com 한국어",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WamdrRm1zR0ZGSmlyUHl6T21CcHBmS3BYXzU5ZVN5TzZxMTNQWXRpYUU5eTd5M2oteXFlU3JLOTVacEJCOS03X29OMmN2Sjl5N1Q5a00zZENJdERWVEFwUUM2UVBZZzJrLUNQSmZuN2s?oc=5",
-     "s": "Investing.com 한국어",
+     "t": "삼성전자 2차 구간 0.5% 앞, 5,000만 원 계좌라면 1·2·3차 분할매수 금액을 실제로 계산해 봤습니다 - 네이버 프리미엄콘텐츠",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblJudU1aR1BXcGp0cmNoRm13VldEQnlYdm5oX19fajZMeXRHTlJyN2E1T2RGWkNxdk1mR1dodTRZWXRzQVNvQ3N4bnV5NU1LaVVJbGVYMy15Qm9Wanlac08zandwZl9hQWxXLTZBVW9LZFdvbTZSQlFxSThWeExncEh5Y0hORXZHYnl2X3REaVJWT0c5?oc=5",
+     "s": "네이버 프리미엄콘텐츠",
      "d": "12-12"
     },
     {
-     "t": "'검은 금요일' 삼성전자 6%↓SK하이닉스 8%↓[핫스탁](종합) - 뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFQUlGUW1aOWIwY0xWakZDaGtsSkc4bzBNU0ZIT2VidG9qSlJYLV9tVU5FMjVGYmdNVDMtWVRMRlFLM2RHR3lwX2FkOUZPTTkzVTZZemZ1c0pJRE9MLVJIc9IBeEFVX3lxTE1FR2ptUmdCdWs5eTNoMlV5YzB3QkxqbFQ5WFl6UXZRQ01yQXkzT0MwZzI1SDJ4MTJXM0Nfc0xaVGI4N0c2N245bnhyRTJPalZ6WHRfREVxYXdaN1BiRC1kU0RpQlRWTkdqZGVrMTBGQXVfMTBQUGgwUQ?oc=5",
-     "s": "뉴시스",
-     "d": "12-11"
+     "t": "삼성 대신 구글로…이재용 장녀 이원주, 美 실리콘밸리서 첫발 - 머니투데이",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DZlV0N1V1dG1FMGhaamt4djBsVUNvNWlfeVl6dkRXb0pCS0ZkOGxsLUZlcHRBc3piMlowZzJ5TEd1MnR5WEpvZy1mSVc5U1ZjbjgyUEhCNDJULThudWNMem5DQ3pqS254SV9J0gFwQVVfeXFMTVlUUkNTSWIzRTFkTzk2ajJ6QVlNWXVRTTNMN1lGcXpLS3RNMnpreFdzb0xtM0ROaDl1QXg3bjdjSXhNYjdEZGswZEVSN3hSM2JxT3V6MGdma0l0WTQ5dG1HS3paN2pCVVp1RklMS0VkYw?oc=5",
+     "s": "머니투데이",
+     "d": "12-12"
     },
     {
-     "t": "KB證 “中 메모리 증설 차질 불가피…삼성전자·SK하이닉스 가격 협상력 수혜” - 이투데이",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2Y00tVVZlVG5panJ4cTJjUDVPTVJNT1F3QlZhRUtvc2YwbDJJZGMya2Fob09aMmkwSTh0YUdNS1hQM0pQbGV5MnBuUEIxOWh5OGVpdA?oc=5",
-     "s": "이투데이",
-     "d": "12-11"
+     "t": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다 - 전자신문",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQZ0I5UWxvaElQWmpGMEV1eFFseDNuOXNDV0hGMHpZVGlEQmhybVQ2RWlyVkdVOWF5Y09HMUNGUGtfMFd0ekRYQVdNXzZEdw?oc=5",
+     "s": "전자신문",
+     "d": "12-12"
     }
    ]
   },
@@ -2536,9 +2505,9 @@
    "error": null,
    "news": [
     {
-     "t": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락 - 한겨레",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-     "s": "한겨레",
+     "t": "코스피 4% 급락해 개장 7분만에 매도 사이드카…SK하이닉스 6.7% 하락 - 전자신문",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LbGhtMVVCbUhILXNYVGh1Um42WDZTT0VoVDB1VHRxUW9CVnMxQm1IQTcwM2tOTENyVnRwUm1qNTZtM1FHTUxCLTRHa2tKQQ?oc=5",
+     "s": "전자신문",
      "d": "12-11"
     },
     {
@@ -2548,21 +2517,21 @@
      "d": "12-11"
     },
     {
-     "t": "\"하이닉스 납품 위해 가짜 명함도…\" 대형 로펌 대표 '구속기소' - 한국경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55SjRUNWoyS2ZObng1NjZCRXUzSDVqSGtWalR3VE1YaWk4MnRGbXdGMFFZS1lhMFJSSVNQYnV2RmtJWGxHUThKWGxFMm1Calg4Q2l2Q2pGYTJvZw?oc=5",
-     "s": "한국경제",
+     "t": "강남 르메르디앙 부지 점찍은 SK하이닉스, 이번 달에 매매계약 체결 - SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53M2djZGtOQ3VrQS1zVlMwSWN5OV9WaVRDYVRDVk0ycHBuRE5MekpMbUd0TzE1X2ExemRiZmlzMkQyZUw0UkYyMnNmOGVkcFljVW1BeHRWZEpXUTg?oc=5",
+     "s": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+     "d": "12-10"
+    },
+    {
+     "t": "‘7만전자’ 외쳤던 전문가, 이젠 ‘4만전자’?…직접 밝힌 이유가 - 마켓인",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfcUZEdUNyV0ZvQVIwaEtwaThnQ2VOSnZFRkRNNFAzb05QRm9zRDI2M09vLVVkN1lVVWU5Z19hWGVwb1JpRWZJZzNMd1FDQkJJVHdQcWtQNEZTcEZTNDNuNTNtaXg1eDhIT2xTeFlJWDNBLVE?oc=5",
+     "s": "마켓인",
      "d": "12-11"
     },
     {
-     "t": "삼성 반도체 기술 빼돌려 SK하이닉스 납품·중국 진출 구상까지…대형 로펌 전 대표 구속기소 - 디지털데일리",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wOEF5eE1VZE5kY3B3VnNEcGRVeEQ1ejhWbXU1UUFiUzVhYjhMdHRwYmpVZl9udVE2SFRUNWlzem9SV3BGSXBiTE1jaERxS2hSbXktSVg3LVJFenA3SWZ0b1dn?oc=5",
-     "s": "디지털데일리",
-     "d": "12-11"
-    },
-    {
-     "t": "'검은 금요일' 삼성전자 6%↓SK하이닉스 8%↓[핫스탁](종합) - 뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFQUlGUW1aOWIwY0xWakZDaGtsSkc4bzBNU0ZIT2VidG9qSlJYLV9tVU5FMjVGYmdNVDMtWVRMRlFLM2RHR3lwX2FkOUZPTTkzVTZZemZ1c0pJRE9MLVJIc9IBeEFVX3lxTE1FR2ptUmdCdWs5eTNoMlV5YzB3QkxqbFQ5WFl6UXZRQ01yQXkzT0MwZzI1SDJ4MTJXM0Nfc0xaVGI4N0c2N245bnhyRTJPalZ6WHRfREVxYXdaN1BiRC1kU0RpQlRWTkdqZGVrMTBGQXVfMTBQUGgwUQ?oc=5",
-     "s": "뉴시스",
+     "t": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓ - 뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
+     "s": "뉴스핌",
      "d": "12-11"
     }
    ]
@@ -2969,27 +2938,27 @@
      "d": "12-11"
     },
     {
-     "t": "인바디, 정근식 서울시교육감과 직업계고 인재 육성 논의 - 메드월드뉴스",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JZy04U05Cbjd2dDVfUURSaUhBNEtoMTREeXhXb0dQSk9BUXdUMFJGWU5wWVdoazNpeDJTLXNTWjc3RFoxdVJ0ZzU4SGs2RmhjdjRRV0tUZVo3TjRadlY5dWJVMlJnb2tZcFBBQg?oc=5",
-     "s": "메드월드뉴스",
-     "d": "12-11"
-    },
-    {
      "t": "인바디, 직업계고 인재 채용 확대…5년간 정규직 4배 늘려 - 뉴스1",
      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UamxqSFRZb0ZVRTNudHRORFJpTGVGR2ZBdFZYWW9hX3FJRGxCWEZsU1VFNXhDd3UyLTdsLTFGRDJVLW5aN25tSVl6dURSVUpCNFQ3OVl3?oc=5",
      "s": "뉴스1",
      "d": "12-11"
     },
     {
-     "t": "스카이랩스, 인바디처럼 측정기기서 데이터 사업으로…글로벌 확장 - 뉴스포스트",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NWFp0VkFJNDFJYVR6Q3lVUUM5ei1aSnZ3XzQ2YWZrTEZCLTZfaUwyU2tIRFJ3Y19Mbkp3RllOZ3FFZjltVF9nUmNmMlBfMjZzV21LX2Q4amxaT0V5Q0w4Q3daR0VRSjQ5?oc=5",
-     "s": "뉴스포스트",
-     "d": "12-11"
+     "t": "서울시교육청, 인바디 현장실습 점검…서울로봇고 학생 5명 취업 - 한국대학신문",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsSjNVTU1wamJYN2NNdkZzQW5sbGJzOURlZGgwUmVPWG1NcHlsU0Qzdm0yMzM5SDQ1WlRjLVZWVHVDNTBZWXhvRElhVjVmamVKXzNfX2hQa2VRV3VVb0dhakF6NXk0QQ?oc=5",
+     "s": "한국대학신문",
+     "d": "12-10"
     },
     {
-     "t": "인바디, 정근식 서울시교육감과 직업계고 인재 육성·채용 확대 논의 - 더바이오",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZklIN3o1dFhNVGxBTDRRSTc3VWg3STUxbUJ1U2dwa3JJN3lydGczUGpVMU9HdnNVcmtfa18xLUJvdHpmUElmd0RUQUlQaklIcnhzUnVGaWhsR29PLVhTbkViLU1PbHVvY3FkSNIBcEFVX3lxTE90Mmc3NXBteWlrOWhHLXZIRVVmcDJmNWxOUTFVVWh0Y3QwVy1YNDVtZ2s5M3RqTFhfaXBGd0pxZVY3V1J0Q0FrZ2RsYWJQYmU4UXN4QnVvQjU3WVJiY3dSM2J4UGJIdEt4MTFtR1k5cm8?oc=5",
-     "s": "더바이오",
+     "t": "서울시교육청, 서울로봇고 5명 채용한 인바디 현장실습 점검 - 뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByekdUSFlZOU02dm9VNmpHc2FwRHNaUWl4aXQtOE1vSlFtT21zT21EMFdoODhLTWZzY05MS0hVZ0xJQzJOLXMxTF9vM1JUUjF3WWxRbFhYNUI1VHZV?oc=5",
+     "s": "뉴스핌",
+     "d": "12-09"
+    },
+    {
+     "t": "인바디, 정근식 서울시교육감과 직업계고 인재 육성 논의 - 메드월드뉴스",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vdk9Dc283eGNRVEJTRWFFeTVNZlYwN0wxemNEUmJRSF9XVEgtNG9XVWtQQUg2ZFItOXV5NEpLVXJaUGJDUzBDVzN6WDFKMlIyQUoyMXptdjhBajZ3cmpDRWtyVWJDb3d0STlNdkJB?oc=5",
+     "s": "메드월드뉴스",
      "d": "12-11"
     }
    ]
@@ -3392,18 +3361,12 @@
      "t": "美, 두산에너빌 기자재 공급 ’테라파워 SMR 프로젝트’에 800만 달러 수수료 면제 By The Guru - Investing.com 한국어",
      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESXRZYmEwejR3VUNhMi1XbjB2T3dQY0lSTWVQR1lhNi1NYXp4M0g1bHpfRjlndUgydFFzMzlxbDNXNVpOMk9YNjZ6eWR4TUlmYW9EQnUwZ0EyMHZ6dW9WMmZJLXhHZlo4STlyWkVPMms?oc=5",
      "s": "Investing.com 한국어",
-     "d": "12-11"
+     "d": "12-12"
     },
     {
      "t": "두산에너빌리티, 체코 원전 ‘국내 공급망 중심·현지 협력 병행’…스코다JS 경영진 방한 - 동아일보",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQlVaM3V6VHBZZEF1N1YzMWdUUk1HYVlEVHNvdjMxRXRfSWJwWG44ZVkxNmVkbzFDWUduTE1ybjFnZ0lyMl9KYjZIR1dLOHVucEl1Mkd6eXAtVlY5Qm5Na1lQb0pFOFFOSzhnaGU0TDdqUEg1YV9lQ0ptRDQwRkM1ak9vMV9COWx5a2w2UVJB0gFmQVVfeXFMT2Q4N0N6SlFSbW9BaUhyTFRLaVFHbW9CeXF5X2RBOEFLclotTjFvekxIc2ZPUUJyM2ZWSmdMVFN5OGtweEF4dlpZYTRDTGhNQzZhWXhHMWFLc0ZGRFZuV205UmVWSVd3?oc=5",
      "s": "동아일보",
-     "d": "12-09"
-    },
-    {
-     "t": "두산에너빌리티, 체코 원전 기자재 현지 공급망 다진다 - 전기신문",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQnFERUs5d08wSWxzWlhPY3pBTC00SW5CTC1hRzdwOFZlT1FiM2hva08zbHFFdlBxSW1EYmZWdGo5YkluV01tUnNIMHF4a3VBcUplSmdERGpCd0ZZVnJKdjdRTjBHV2hmdUNmadIBcEFVX3lxTFBjRWtQZUp2d0Y5eUFXYXR4WHlqQzY1a3NabzZhWXNab1dKeUZTcGlOMEpRaGtQampaOE04bl8yRE81WUZIdkZtZFYySGxINkpqV21hZUp3cFJGODdyLUV5ZmhlWWVORGRudEtIci11Q2Y?oc=5",
-     "s": "전기신문",
      "d": "12-09"
     },
     {
@@ -3413,10 +3376,16 @@
      "d": "12-10"
     },
     {
-     "t": "두산에너빌리티, '원전 3기' 발주 기대…가스터빈도 해외서 약진 - 파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wOE1MYXI2Sm5GN2lYcFlFXzFSWS01Ui0wWEtCUnRreWhZVXZqOTdLZHJUZjd6eFpPb3dfS08xYzlaOEV2ajhLeXhkNHk5Z0pJb29JeWxsZGJodw?oc=5",
-     "s": "파이낸셜뉴스",
-     "d": "12-11"
+     "t": "두산에너빌리티, 체코 원전 기자재 현지 공급망 다진다 - 전기신문",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQnFERUs5d08wSWxzWlhPY3pBTC00SW5CTC1hRzdwOFZlT1FiM2hva08zbHFFdlBxSW1EYmZWdGo5YkluV01tUnNIMHF4a3VBcUplSmdERGpCd0ZZVnJKdjdRTjBHV2hmdUNmadIBcEFVX3lxTFBjRWtQZUp2d0Y5eUFXYXR4WHlqQzY1a3NabzZhWXNab1dKeUZTcGlOMEpRaGtQampaOE04bl8yRE81WUZIdkZtZFYySGxINkpqV21hZUp3cFJGODdyLUV5ZmhlWWVORGRudEtIci11Q2Y?oc=5",
+     "s": "전기신문",
+     "d": "12-09"
+    },
+    {
+     "t": "두산에너빌리티, 5.6조 체코 원전 ‘현지화’ 속도…스코다JS와 공급망 맞손 - 인더스트리뉴스",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LbzZpcFVoY0hmajBGNGdRYmVJNnVhWWFvN3hMSU5wdHB3Y19GaE00Wk00VU55T05hX3JtT2s2MU1Oa1U1NTNHQzE0ZTZrLVJOc1U1S1ZDUVFJNHBVN2JZem9vWGlnWlZCTmcyektHNGMxdw?oc=5",
+     "s": "인더스트리뉴스",
+     "d": "12-09"
     }
    ]
   },
@@ -3815,33 +3784,33 @@
    "error": null,
    "news": [
     {
-     "t": "머스크 “테슬라 FSD V15, 승객 하차 뒤 차량 단독 귀가 가능” - 글로벌이코노믹",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUFTUkswSXJvWVhORVpaXzhwWmdrZHJRQ2ZOTjIyaDhaZDdIUFMwV1BldUJOQVpzZXliYW5FNjlXN1BBb05peGlfR0xGTm1uUnFVTWlBZGhTT1hqN0pJTjZGUEtwa09MSnRqcXE3a2JPcjJzVzR0eFkyQjF0ZmZsLU53?oc=5",
-     "s": "글로벌이코노믹",
-     "d": "12-10"
-    },
-    {
-     "t": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여부 촉각 - 제민일보",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wOWtRRExpS3RwSHNZM0RTalo0WlUtYTJBNXFiS0RMYkxLSzcyeFV1czlzR2RQUEllSWRXbGxsLVFPME11WDJIWEp5bmNseHFVd2tTbDQ4OUxleFVqd25pSFJ5Q2dBaWs?oc=5",
-     "s": "제민일보",
-     "d": "12-12"
-    },
-    {
-     "t": "최정윤, 대구까지 테슬라 자율주행 도전…운전대 놓고 한 말이 \"할 일이 없네\" ('맘대로뛰는') - 조선일보",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1JhblJTX2dBY1ZIa1NiVDc0X3lzUE5xS29XWi1JbFVUSEtvdE5NMjJud1NoTVpKb3REMWViNzZSSEh0VjhJV1oxMXRBenZ0ZHpQdlhnNEFQUnZDMDdxRm90X3gtWmk0VmdjSERTbG5GS1hRemRUX0J1UFUzYmVvemE2NG5tRG1QTzlXQS1wdw?oc=5",
-     "s": "조선일보",
-     "d": "12-11"
-    },
-    {
      "t": "\"오토파일럿 오작동으로 사망\"…美서 테슬라 상대 소송 - 연합뉴스",
      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95bG5Vd1Y5dzE5UHBjMUUzamMxWC1EM3djRVY0X3JwWmFxTHFjaVU2OUJ4VXY5VktzTkl1VExSajNqMzdJdmpIZEtTYXlROFJYRmxaNWJxa2p6eFXSAWBBVV95cUxObDFybTlKWVctSldWY3BYRlVmNUZTc2ExQXRUQmw3WHI3Sm16NFpULUx0ZWE0SkItUlhsU3RrQWhIS3VOQlNrcXg2aU5Iei01VHZlWTBtUjNUUVFwWDJlWmk?oc=5",
      "s": "연합뉴스",
      "d": "12-12"
     },
     {
+     "t": "머스크 “테슬라 FSD V15, 승객 하차 뒤 차량 단독 귀가 가능” - 글로벌이코노믹",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUFTUkswSXJvWVhORVpaXzhwWmdrZHJRQ2ZOTjIyaDhaZDdIUFMwV1BldUJOQVpzZXliYW5FNjlXN1BBb05peGlfR0xGTm1uUnFVTWlBZGhTT1hqN0pJTjZGUEtwa09MSnRqcXE3a2JPcjJzVzR0eFkyQjF0ZmZsLU53?oc=5",
+     "s": "글로벌이코노믹",
+     "d": "12-10"
+    },
+    {
      "t": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운] - 한국경제",
      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLV0taTUpyY2ZPUnlCQVdlZVFGbDBJM0JDVHczdlRrOGRabUtQczlaSHFwTGY5WTZWM0l4Q0xSQlhaMHNqNExoakx4VkFuX25fRUdlUWNuNHlnUQ?oc=5",
      "s": "한국경제",
+     "d": "12-12"
+    },
+    {
+     "t": "테슬라, 매튜스와 배터리 특허 분쟁 봉합…건식 전극 기술 개발 주목 - 제민일보",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zVVVyNVd2cDI4a2Z1ZU5CWHZWZmpUQk55WlNoQzV0cGN0MDRhQnVrT1kwVGVRaXJ3YVk5WnlXeGg0RUh5VXY2b1FUajlnb1pRTnZiNDhndlJOXzFuaDMtSjR1SHlIcUE?oc=5",
+     "s": "제민일보",
+     "d": "12-11"
+    },
+    {
+     "t": "스페이스X, 테슬라와 합병 무산에 주주가치 희석 우려 완화…주가↑ - 마켓인",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRlI3Z0t1UkRHeDd0VXhFU0tUcV9IR3h1dUhKVWpjQ1JxZTA2RnJkOTVoUmgyRkVGcGN5WVlpcjJVQnpRRERyT3FzSlVISklOb2Z4dDFpNDh6NzZzMGZrRi1wbVZuazlrLWdqRHRlR3dQNk0?oc=5",
+     "s": "마켓인",
      "d": "12-12"
     }
    ]
@@ -4247,27 +4216,27 @@
      "d": "12-11"
     },
     {
-     "t": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\" - AI타임스",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFT3ZPUENPU0dSenNNaGl2S2RwMVhzMm8xYnM4M1FnbTNXNjF5VElxRU5ueHUweU5LLVVRUWEyckowWFd4WWt3MVFhcGZ3UDN3R1hSWFhtVWNST0tLNjAwaXdPV3JOdWE5Q1E?oc=5",
-     "s": "AI타임스",
-     "d": "12-11"
+     "t": "AI칩 밀반출 막으려… 엔비디아, 판매 대신 임대 - 조선일보",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWFJmQThJLWhZMnZCc0ZoNm1zdUJhQWw1X1dLdm1JQ29GRzlHd1hBSzNqTVlUNDhxVXp0enNHVHNJblpxd2hicXZ1QTg1cUVNWm1id0xkVG56ZnFWenVGd1drYzhhSGdKejdibU50MnctZlpYOXdFbWlBOG1xYVRLMV9fTQ?oc=5",
+     "s": "조선일보",
+     "d": "12-12"
     },
     {
-     "t": "위기의 러트닉, 엔비디아 청문회 앞두고 '라이벌' 베선트에 역공 - 연합뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13NkhEanN5ejRlMUpyUE4wcmIzODVOY1BLUmE1WEFyTldfWG1vczc5R3ZLSGgyeVJFS1lZQnltVUE3a2Fsd0RxSVFjUzhaTmtSVWc0N0NUY21yRUHSAWBBVV95cUxOd2hjRTYzZHlTaHk1SXdDLTVIQV9PWnpKTWpsUU9oZmctTU5zdjlnU1NMNk54Ukk1R0RnUFRnZWtVamF1YktoUXZLWVFPb0NJQVdCVUhrRWJLNWRzeEx4WjI?oc=5",
+     "t": "엔비디아 GPU 임대 전환 촉각…네오클라우드 이틀째 급락 - 연합뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ay1nbExNRTZLUTNzTnFnWXBDUUpVYlY4QUZYZnhNZTlLVTB6WHlMSGlvUy1Ta2E1UzVNZ3RiakplbUozVTdWWTBmR1hyazNuVE9Ka3BZOXBkSFnSAWBBVV95cUxNTFljTDlnU1hzVEFxeE9LNjl1MlU0RUpOMFdPdlRmdGMtMjFFeXkwUU1qZmVNSkpMQlZxUEJRMzJsVmh0MVcxSS1yeTNUdEJ1akIzWFVZS0l6UDlZanF6R1c?oc=5",
      "s": "연합뉴스",
      "d": "12-12"
     },
     {
-     "t": "엔비디아보다 성능 떨어져도 승산 있다?…中 AI 반도체의 추격 전략 - 뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VUNkSzN5Z3FqQ2ZRd1FMM0hhUVQtaTlNdm5vb09KTFh5eW1EOVYycHZBS1NOM1daVFlDckVYUWVtNVBrdlFOT0tsNm1QbEpjcXJGNG1aY2tOWjJ1SXgyRdIBeEFVX3lxTE5lb01ab2puNVNwekJPRlZSM0xISjdwX1JHRjBNeGR2TjhEdDVEb19seFBSSUtGci10ZjhpaVhKc1JzOTVaakM0dnBXWUFuZVpqakZQTGRkSGpjTmt1OFhwTWtzMzBGS2kwei04WTlfTjJxM2dTejZJZA?oc=5",
+     "t": "\"젠슨 황·트럼프 친분에 美 상무부, 엔비디아 칩 中 밀수조사 지연\" - 뉴시스",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Ny1COG5EQmhobHprUzJoSnlJY3VZSU41T0NZd3BuVmtfQ3ZUOUF0Z0tDZ1cyVlQzamNEenpTd1RBa0ozZFpLTGt1M3lCS05RRVlhX2RyQk5EbWI4YmJ5bdIBeEFVX3lxTFA1ZXVVVHRZclJSemE2R2tjbG5GdUVmV2hIaVF2M3dwSllhNmdxVDJfLTQzNHZXYjRVaXlLeUF2Vkc2cWVhbmRTMlJ5NXJWc0pCaHdDa1h4Y3g5Q0pNRHA1QUlWdXgzVEhZRjJWR1dMdHpybm5HVnZqOA?oc=5",
      "s": "뉴시스",
      "d": "12-12"
     },
     {
-     "t": "엔비디아 젠슨 황, 미 의회 비공개 회의…중국 AI 반도체 불법 유통 의혹 쟁점 - 제민일보",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90T3NLb3ZHOXZzUGdUVHAtVkg1bDZnaTF4djZqb2tiejdXVWt5NnBBSHlHTlp3NmRPTTdOcm1UMmp5NWRaUkUxWDk5NjZfVVZKTFdMdFRyN3BIOHd4SkQ5U2tjVjlGc1E?oc=5",
-     "s": "제민일보",
+     "t": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운] - 한국경제",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLV0taTUpyY2ZPUnlCQVdlZVFGbDBJM0JDVHczdlRrOGRabUtQczlaSHFwTGY5WTZWM0l4Q0xSQlhaMHNqNExoakx4VkFuX25fRUdlUWNuNHlnUQ?oc=5",
+     "s": "한국경제",
      "d": "12-12"
     }
    ]
