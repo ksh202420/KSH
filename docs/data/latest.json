@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T08:52:47+09:00",
- "generated_at_display": "2026-12-12 08:52 KST",
+ "generated_at": "2026-12-12T16:03:57+09:00",
+ "generated_at_display": "2026-12-12 16:03 KST",
  "total": 10,
  "ok": 10,
  "failed": 0,
@@ -1244,13 +1244,13 @@
     "핵심 지표가 없어 판단을 보류합니다"
    ],
    "entry": 135.97,
-   "stop": 120.4,
+   "stop": 120.26,
    "resistance": 176.42,
-   "risk_pct": 11.4,
+   "risk_pct": 11.6,
    "ma20": 135.97,
    "ma200": null,
    "rsi14": 56.3,
-   "atr14": 7.78,
+   "atr14": 7.85,
    "stale": false,
    "error": null,
    "news": [
