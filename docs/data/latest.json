@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T11:36:10+09:00",
- "generated_at_display": "2026-12-16 11:36 KST",
+ "generated_at": "2026-12-16T16:10:26+09:00",
+ "generated_at_display": "2026-12-16 16:10 KST",
  "total": 10,
  "ok": 4,
  "failed": 6,
@@ -8,32 +8,32 @@
   {
    "name": "Apple",
    "code": "AAPL",
-   "error": "FetchError: AAPL: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: AAPL: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   },
   {
    "name": "Microsoft",
    "code": "MSFT",
-   "error": "FetchError: MSFT: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: MSFT: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   },
   {
    "name": "테슬라",
    "code": "TSLA",
-   "error": "FetchError: TSLA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: TSLA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   },
   {
    "name": "엔비디아",
    "code": "NVDA",
-   "error": "FetchError: NVDA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: NVDA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   },
   {
    "name": "스페이스x",
    "code": "SPCX",
-   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   },
   {
    "name": "팔란티어",
    "code": "PLTR",
-   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
+   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
   }
  ],
  "items": [
@@ -158,7 +158,7 @@
     179500,
     175200,
     172000,
-    170500
+    173800
    ],
    "hist_ma200": [
     167076,
@@ -280,7 +280,7 @@
     243115,
     243040,
     242936,
-    242788
+    242804
    ],
    "hist_from": "2026-06-24",
    "hist_dates": [
@@ -411,8 +411,8 @@
    "currency": "KRW",
    "last_date": "2026-12-16",
    "bars": 3000,
-   "close": 170500.0,
-   "change_pct": -0.87,
+   "close": 173800.0,
+   "change_pct": 1.05,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -421,14 +421,14 @@
     "12−1 모멘텀 +81% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 170500.0,
-   "stop": 149328.89,
+   "entry": 173800.0,
+   "stop": 152186.03,
    "resistance": 286500.0,
    "risk_pct": 12.4,
-   "ma20": 183355.0,
-   "ma200": 242788.0,
-   "rsi14": 37.2,
-   "atr14": 10585.56,
+   "ma20": 183520.0,
+   "ma200": 242804.5,
+   "rsi14": 39.3,
+   "atr14": 10806.99,
    "stale": false,
    "error": null,
    "news": [
@@ -585,7 +585,7 @@
     1194000,
     1187000,
     1150000,
-    1153000
+    1178000
    ],
    "hist_ma200": [
     947822,
@@ -707,7 +707,7 @@
     1554215,
     1555405,
     1556400,
-    1557140
+    1557265
    ],
    "hist_from": "2026-06-24",
    "hist_dates": [
@@ -838,8 +838,8 @@
    "currency": "KRW",
    "last_date": "2026-12-16",
    "bars": 3000,
-   "close": 1153000.0,
-   "change_pct": 0.26,
+   "close": 1178000.0,
+   "change_pct": 2.43,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -848,14 +848,14 @@
     "12−1 모멘텀 +103% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 1153000.0,
-   "stop": 975500.62,
+   "entry": 1178000.0,
+   "stop": 994786.33,
    "resistance": 1935000.0,
-   "risk_pct": 15.4,
-   "ma20": 1187050.0,
-   "ma200": 1557140.0,
-   "rsi14": 43.8,
-   "atr14": 88749.69,
+   "risk_pct": 15.6,
+   "ma20": 1188300.0,
+   "ma200": 1557265.0,
+   "rsi14": 45.9,
+   "atr14": 91606.83,
    "stale": false,
    "error": null,
    "news": [
@@ -1012,7 +1012,7 @@
     43350,
     44800,
     44550,
-    43850
+    43400
    ],
    "hist_ma200": [
     32300,
@@ -1134,7 +1134,7 @@
     45233,
     45285,
     45330,
-    45376
+    45374
    ],
    "hist_from": "2026-06-24",
    "hist_dates": [
@@ -1265,8 +1265,8 @@
    "currency": "KRW",
    "last_date": "2026-12-16",
    "bars": 3000,
-   "close": 43850.0,
-   "change_pct": -1.57,
+   "close": 43400.0,
+   "change_pct": -2.58,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -1275,14 +1275,14 @@
     "12−1 모멘텀 +32% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 43850.0,
-   "stop": 39183.85,
+   "entry": 43400.0,
+   "stop": 38712.42,
    "resistance": 59300.0,
-   "risk_pct": 10.6,
-   "ma20": 44835.0,
-   "ma200": 45376.0,
-   "rsi14": 46.0,
-   "atr14": 2333.08,
+   "risk_pct": 10.8,
+   "ma20": 44812.5,
+   "ma200": 45373.75,
+   "rsi14": 44.7,
+   "atr14": 2343.79,
    "stale": false,
    "error": null,
    "news": [
@@ -1439,7 +1439,7 @@
     48500,
     48250,
     47600,
-    47100
+    48300
    ],
    "hist_ma200": [
     89684,
@@ -1561,7 +1561,7 @@
     84071,
     83795,
     83523,
-    83252
+    83258
    ],
    "hist_from": "2026-06-24",
    "hist_dates": [
@@ -1692,8 +1692,8 @@
    "currency": "KRW",
    "last_date": "2026-12-16",
    "bars": 3000,
-   "close": 47100.0,
-   "change_pct": -1.05,
+   "close": 48300.0,
+   "change_pct": 1.47,
    "score": -100,
    "verdict": "매도",
    "demoted_reason": null,
@@ -1701,14 +1701,14 @@
     "200일선 아래 — 장기 추세 하락 (−30)",
     "12−1 모멘텀 -47% — 1년 흐름 하락 (−25)"
    ],
-   "entry": 46502.5,
-   "stop": 40408.19,
+   "entry": 46562.5,
+   "stop": 40296.76,
    "resistance": 88100.0,
-   "risk_pct": 13.1,
-   "ma20": 46502.5,
-   "ma200": 83252.0,
-   "rsi14": 45.3,
-   "atr14": 3047.15,
+   "risk_pct": 13.5,
+   "ma20": 46562.5,
+   "ma200": 83258.0,
+   "rsi14": 47.8,
+   "atr14": 3132.87,
    "stale": false,
    "error": null,
    "news": [
@@ -1752,7 +1752,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: AAPL: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: AAPL: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -1808,7 +1808,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: MSFT: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: MSFT: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -1864,7 +1864,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: TSLA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: TSLA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -1920,7 +1920,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: NVDA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: NVDA: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -1976,7 +1976,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -2032,7 +2032,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
+   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
    "reasons": [],
    "close": null,
    "change_pct": null,
