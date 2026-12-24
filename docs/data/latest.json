@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T12:15:50+09:00",
- "generated_at_display": "2026-12-24 12:15 KST",
+ "generated_at": "2026-12-24T14:59:56+09:00",
+ "generated_at_display": "2026-12-24 14:59 KST",
  "total": 10,
  "ok": 8,
  "failed": 2,
@@ -8,12 +8,12 @@
   {
    "name": "스페이스x",
    "code": "SPCX",
-   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
+   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
   },
   {
    "name": "팔란티어",
    "code": "PLTR",
-   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…"
+   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…"
   }
  ],
  "items": [
@@ -1417,7 +1417,7 @@
     186200,
     177600,
     182300,
-    183300
+    184600
    ],
    "hist_ma200": [
     174772,
@@ -1539,7 +1539,7 @@
     242344,
     242256,
     242306,
-    242265
+    242272
    ],
    "hist_from": "2026-07-02",
    "hist_dates": [
@@ -1670,8 +1670,8 @@
    "currency": "KRW",
    "last_date": "2026-12-24",
    "bars": 3000,
-   "close": 183300.0,
-   "change_pct": 0.55,
+   "close": 184600.0,
+   "change_pct": 1.26,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -1680,14 +1680,14 @@
     "12−1 모멘텀 +53% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 183300.0,
-   "stop": 164623.36,
+   "entry": 184025.0,
+   "stop": 165262.65,
    "resistance": 279500.0,
    "risk_pct": 10.2,
-   "ma20": 183960.0,
-   "ma200": 242265.0,
-   "rsi14": 47.5,
-   "atr14": 9338.32,
+   "ma20": 184025.0,
+   "ma200": 242271.5,
+   "rsi14": 48.3,
+   "atr14": 9381.18,
    "stale": false,
    "error": null,
    "news": [
@@ -1844,7 +1844,7 @@
     1247000,
     1170000,
     1187000,
-    1177000
+    1183000
    ],
    "hist_ma200": [
     1018015,
@@ -1966,7 +1966,7 @@
     1559960,
     1561115,
     1562805,
-    1563985
+    1564015
    ],
    "hist_from": "2026-07-02",
    "hist_dates": [
@@ -2097,8 +2097,8 @@
    "currency": "KRW",
    "last_date": "2026-12-24",
    "bars": 3000,
-   "close": 1177000.0,
-   "change_pct": -0.84,
+   "close": 1183000.0,
+   "change_pct": -0.34,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -2107,13 +2107,13 @@
     "12−1 모멘텀 +78% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 1177000.0,
-   "stop": 1017914.66,
+   "entry": 1183000.0,
+   "stop": 1023914.66,
    "resistance": 1855000.0,
-   "risk_pct": 13.5,
-   "ma20": 1222200.0,
-   "ma200": 1563985.0,
-   "rsi14": 46.1,
+   "risk_pct": 13.4,
+   "ma20": 1222500.0,
+   "ma200": 1564015.0,
+   "rsi14": 46.6,
    "atr14": 79542.67,
    "stale": false,
    "error": null,
@@ -2271,7 +2271,7 @@
     45350,
     47100,
     46800,
-    44800
+    44150
    ],
    "hist_ma200": [
     33100,
@@ -2393,7 +2393,7 @@
     45543,
     45620,
     45711,
-    45787
+    45784
    ],
    "hist_from": "2026-07-02",
    "hist_dates": [
@@ -2524,8 +2524,8 @@
    "currency": "KRW",
    "last_date": "2026-12-24",
    "bars": 3000,
-   "close": 44800.0,
-   "change_pct": -4.27,
+   "close": 44150.0,
+   "change_pct": -5.66,
    "score": -9,
    "verdict": "관망",
    "demoted_reason": null,
@@ -2534,14 +2534,14 @@
     "12−1 모멘텀 +30% — 1년 흐름 상승 (+25)",
     "두 지표가 서로 엇갈립니다 — 어느 쪽도 확신할 수 없어 관망"
    ],
-   "entry": 44800.0,
-   "stop": 40242.72,
+   "entry": 44150.0,
+   "stop": 39449.86,
    "resistance": 59300.0,
-   "risk_pct": 10.2,
-   "ma20": 45410.0,
-   "ma200": 45787.0,
-   "rsi14": 48.8,
-   "atr14": 2278.64,
+   "risk_pct": 10.6,
+   "ma20": 45377.5,
+   "ma200": 45783.75,
+   "rsi14": 46.8,
+   "atr14": 2350.07,
    "stale": false,
    "error": null,
    "news": [
@@ -2698,7 +2698,7 @@
     52300,
     52100,
     57200,
-    54800
+    55000
    ],
    "hist_ma200": [
     90424,
@@ -2820,7 +2820,7 @@
     82456,
     82232,
     82115,
-    81936
+    81938
    ],
    "hist_from": "2026-07-02",
    "hist_dates": [
@@ -2951,8 +2951,8 @@
    "currency": "KRW",
    "last_date": "2026-12-24",
    "bars": 3000,
-   "close": 54800.0,
-   "change_pct": -4.2,
+   "close": 55000.0,
+   "change_pct": -3.85,
    "score": -100,
    "verdict": "매도",
    "demoted_reason": null,
@@ -2960,13 +2960,13 @@
     "200일선 아래 — 장기 추세 하락 (−30)",
     "12−1 모멘텀 -51% — 1년 흐름 하락 (−25)"
    ],
-   "entry": 50145.0,
-   "stop": 43941.26,
+   "entry": 50155.0,
+   "stop": 43951.26,
    "resistance": 84300.0,
    "risk_pct": 12.4,
-   "ma20": 50145.0,
-   "ma200": 81936.5,
-   "rsi14": 58.7,
+   "ma20": 50155.0,
+   "ma200": 81937.5,
+   "rsi14": 59.1,
    "atr14": 3101.87,
    "stale": false,
    "error": null,
@@ -3437,7 +3437,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
+   "error": "FetchError: SPCX: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
    "reasons": [],
    "close": null,
    "change_pct": null,
@@ -3493,7 +3493,7 @@
    "verdict": "데이터 없음",
    "score": null,
    "stale": true,
-   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed… | stooq: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceed…",
+   "error": "FetchError: PLTR: 모든 소스 실패 — yfinance: FetchError: 마지막 종가가 비어 있음 | stooq: FetchError: CSV가 아닌 응답: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta nam…",
    "reasons": [],
    "close": null,
    "change_pct": null,
